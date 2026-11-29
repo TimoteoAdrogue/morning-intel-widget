@@ -1,13 +1,14 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T00:00:00Z",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T06:35:48Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: Wall Street closed the Black Friday shortened session (Nov 27) sharply higher — S&P 500 +1.2%, Nasdaq +1.5%, Dow +1% — as a tech/chip rebound (Micron, SanDisk +10%) capped a winning week.",
-    "Markets: All three major indexes finished November higher overall, clawing back a volatile month marked by an AI-stock selloff mid-month.",
-    "Companies: Nvidia stays in flux — the board rejected Jensen Huang's bid to return as CEO despite a record $116B quarterly revenue beat; CFO Colette Kress continues as interim chief.",
-    "Companies: Palo Alto Networks (PANW), HP (HPQ) and SPCX drew attention in earnings/news flow as trading resumed post-Thanksgiving.",
-    "Macro/Policy: The Fed, now under Chair Kevin Warsh, held rates steady at 3.5%-3.75% in October; about half of officials project a hike by year-end, a hawkish shift markets are weighing ahead of the December meeting.",
-    "Macro/Policy: Black Friday online spending is forecast to hit a record (~$12.9B, +9.2% YoY per Adobe); final Mastercard/Adobe tallies for 2026 were not yet available at publish time."
+    "Markets: Wall Street ended a volatile November on a firmer note after the Black Friday (Nov 27) session; the Nasdaq 100 had swung nearly 5% intraday mid-month and briefly entered bear-market territory before recovering.",
+    "Markets: Oil extended its November slide on oversupply worries — WTI/Brent down roughly 20% for the month (around $83/$92 a barrel mid-month) — with Iran/Strait of Hormuz risk capping further losses.",
+    "Markets: Bitcoin extended its selloff, trading near $64K (-14% on the week) as crypto sentiment hit 'extreme fear' amid rising Fed rate-hike bets.",
+    "Companies: Nvidia's leadership situation remains contested — reports conflict on whether Jensen Huang returned as CEO after his Nov 12 resignation (tied to reports linking him to a woman U.S. authorities suspect of ties to Chinese intelligence); some outlets say he was reinstated, while other reporting says the board rejected his return with CFO Colette Kress staying on as interim chief. Sen. Warren has pressed Huang to testify publicly before the Senate Banking Committee on China chip sales.",
+    "Companies: Anthropic (IPO ticker ANT) priced at $83/share (above its $70-78 range) and popped as much as 34% on debut to $111.50 before fading; shares fell further Friday, down ~8.5% to ~$88.91, still above the IPO price. Nvidia had pledged up to $10B pre-IPO, though Fortune reported skepticism that the capital has actually been deployed.",
+    "Macro/Policy: Fed funds futures now price roughly 98% odds of a quarter-point hike at the Dec 9 meeting (up from ~88% a week earlier) after core PCE ran hotter than expected (3.3% vs. 3.2% forecast); the current target range is 3.75%-4.00%.",
+    "Macro/Policy: The White House proposed new tariffs on 14 trading partners; analysts say the bigger market risk is the pace of hikes after December (markets are pricing in up to two more in 2027), not the December move itself."
   ]
 }
