@@ -1,15 +1,14 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T06:36:11Z",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T06:35:05Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: Wall Street rallied into month-end (Dow +1.18%, S&P 500 +1.60%, Nasdaq +2.31% in the holiday-shortened Nov 27 session, Dow's best week since Oct 2022), but all three indexes still finished November lower, with the Nasdaq still roughly 12-13% below its October high.",
-    "Markets: Fed funds futures continue to swing on roughly 80-90% odds of a 25bp hike at the Dec 9-10 FOMC meeting (CME FedWatch), as traders weigh elevated core inflation against still-solid but cooling jobs data.",
-    "Markets: Anthropic (ANT) remains volatile after its blockbuster Nov 19 Nasdaq debut - opened 34% above its $83 IPO price, closed day one at $97.17, and has given back some gains since.",
-    "Companies: Nvidia's leadership crisis continues to roil the stock - reports still conflict on whether Jensen Huang's Nov 12 resignation (tied to an intelligence-related probe) stuck or was reversed, with interim CEO Colette Kress described by some outlets as still running the company.",
-    "Companies: Huang and Commerce Secretary Lutnick face continued congressional pressure over China chip sales - Senate Banking Chair Tim Scott has pushed for testimony around Dec 1-3, with Lutnick set for Dec 10, and Sen. Warren still pressing for public hearings.",
-    "Companies: Alphabet remains a relative AI-trade winner versus Nvidia amid reports Meta is in talks to buy Google AI chips, adding to the reshuffling of AI/chip leadership narratives.",
-    "Macro/Policy: The Fed, now under Chair Kevin Warsh, hiked rates 25bp in September to 3.75%-4.00% (first hike since 2023) as core PCE inflation held above 3% all year; focus now turns to whether a second hike lands Dec 9-10.",
-    "Macro/Policy: The White House's proposed tariffs on 14 trading partners remain a wildcard; analysts say the bigger market risk is the pace of further Fed hikes into 2027 rather than the December decision itself."
+    "Markets: Tech-led rally Monday - Nasdaq +1.45%, S&P 500 +0.65%, Dow +0.1% - but November was the worst month for stocks since 2008 (S&P -3.1%, Nasdaq -3.8%).",
+    "Markets: 10-yr Treasury yield ~4.96%; oil ~$82.59/bbl (-0.6%); gold ~$3,655/oz (-0.4%); bitcoin ~$58,600 (+0.6%). Futures point higher into Tuesday (Nasdaq 100 +1.2%).",
+    "Companies: SpaceX and Tesla are discussing an all-stock merger, haggling over the share exchange ratio; shares rose 3.2% and 3.4% respectively on the news.",
+    "Companies: Anthropic shares jumped 16% to their highest close since IPO; chip/memory names rallied too - Western Digital +10%, Seagate +11%, Micron +6.7%.",
+    "Companies: Novartis fell more than 2% after mixed trial results for a skin-condition drug seen as a key growth driver.",
+    "Macro/Policy: Anthropic CEO Dario Amodei called for legislated 'speed limits' on self-improving AI and said the company is delaying training of its next model.",
+    "Macro/Policy: November ISM manufacturing PMI and October JOLTS job openings data due Tuesday, alongside Marvell Technology earnings."
   ]
 }
