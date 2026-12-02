@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T06:35:05Z",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T06:36:58Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: Tech-led rally Monday - Nasdaq +1.45%, S&P 500 +0.65%, Dow +0.1% - but November was the worst month for stocks since 2008 (S&P -3.1%, Nasdaq -3.8%).",
-    "Markets: 10-yr Treasury yield ~4.96%; oil ~$82.59/bbl (-0.6%); gold ~$3,655/oz (-0.4%); bitcoin ~$58,600 (+0.6%). Futures point higher into Tuesday (Nasdaq 100 +1.2%).",
-    "Companies: SpaceX and Tesla are discussing an all-stock merger, haggling over the share exchange ratio; shares rose 3.2% and 3.4% respectively on the news.",
-    "Companies: Anthropic shares jumped 16% to their highest close since IPO; chip/memory names rallied too - Western Digital +10%, Seagate +11%, Micron +6.7%.",
-    "Companies: Novartis fell more than 2% after mixed trial results for a skin-condition drug seen as a key growth driver.",
-    "Macro/Policy: Anthropic CEO Dario Amodei called for legislated 'speed limits' on self-improving AI and said the company is delaying training of its next model.",
-    "Macro/Policy: November ISM manufacturing PMI and October JOLTS job openings data due Tuesday, alongside Marvell Technology earnings."
+    "Markets: U.S. stocks extended their rebound for a third straight session, with tech/AI shares leading again as markets continue clawing back November's steepest monthly drop since 2008.",
+    "Companies: Nvidia's Jensen Huang testified before House committees Dec. 1 on chip-export compliance to China; a Senate Banking Committee hearing is expected this week amid growing bipartisan pressure in Congress on China tech policy.",
+    "Companies: Robinhood is planning to launch weekend trading in stocks and ETFs as early as January, per the WSJ.",
+    "Macro/Policy: The House passed a sweeping energy permitting bill and sent it to Trump's desk - the biggest energy legislation in years, driven by rising power costs and AI-fueled demand.",
+    "Macro/Policy: China threatened retaliation over a proposed 20%-40% U.S. tariff plan that risks unraveling the fragile trade truce; Beijing has already imposed new export controls on robots and other advanced tech.",
+    "Macro/Policy: AI's profit math keeps getting harder - token prices are falling even as GPU rental costs climb, squeezing margins across the industry despite rising usage."
   ]
 }
