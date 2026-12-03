@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T06:36:58Z",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T06:35:26Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: U.S. stocks extended their rebound for a third straight session, with tech/AI shares leading again as markets continue clawing back November's steepest monthly drop since 2008.",
-    "Companies: Nvidia's Jensen Huang testified before House committees Dec. 1 on chip-export compliance to China; a Senate Banking Committee hearing is expected this week amid growing bipartisan pressure in Congress on China tech policy.",
-    "Companies: Robinhood is planning to launch weekend trading in stocks and ETFs as early as January, per the WSJ.",
-    "Macro/Policy: The House passed a sweeping energy permitting bill and sent it to Trump's desk - the biggest energy legislation in years, driven by rising power costs and AI-fueled demand.",
-    "Macro/Policy: China threatened retaliation over a proposed 20%-40% U.S. tariff plan that risks unraveling the fragile trade truce; Beijing has already imposed new export controls on robots and other advanced tech.",
-    "Macro/Policy: AI's profit math keeps getting harder - token prices are falling even as GPU rental costs climb, squeezing margins across the industry despite rising usage."
+    "Markets: Stocks were mixed Tuesday - Dow +0.6% (+322 pts), Nasdaq -0.5%, S&P 500 roughly flat - as Nvidia fell 3% on renewed export-control scrutiny; Brent crude rose to $95.33/barrel after Iranian attacks on vessels in the Strait of Hormuz, and the 10-year Treasury yield held near 5.08%.",
+    "Companies: Berkshire Hathaway shares rose 0.4% as tributes poured in following the death of Warren Buffett; Ford fell 6.9% after recalling over 700,000 SUVs for a carbon-monoxide risk tied to two deaths and said it will end vehicle production at a German plant by mid-2028.",
+    "Companies: Nvidia's Jensen Huang faces a public Senate Banking Committee hearing today on China chip-export compliance, after a 12-hour closed-door House grilling drew bipartisan rebuke over his inability to recall key details.",
+    "Macro/Policy: Congress passed a sweeping energy-permitting bill and sent it to Trump's desk, reshaping how data-center and grid costs get allocated amid AI-driven power demand.",
+    "Macro/Policy: CMS issued a roadmap for Medicare to pay for AI-driven clinical care, and a new DEA rule taking effect Jan. 1 sets registration requirements for virtual prescribing of controlled substances."
   ]
 }
