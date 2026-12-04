@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T06:35:26Z",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T06:34:25Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: Stocks were mixed Tuesday - Dow +0.6% (+322 pts), Nasdaq -0.5%, S&P 500 roughly flat - as Nvidia fell 3% on renewed export-control scrutiny; Brent crude rose to $95.33/barrel after Iranian attacks on vessels in the Strait of Hormuz, and the 10-year Treasury yield held near 5.08%.",
-    "Companies: Berkshire Hathaway shares rose 0.4% as tributes poured in following the death of Warren Buffett; Ford fell 6.9% after recalling over 700,000 SUVs for a carbon-monoxide risk tied to two deaths and said it will end vehicle production at a German plant by mid-2028.",
-    "Companies: Nvidia's Jensen Huang faces a public Senate Banking Committee hearing today on China chip-export compliance, after a 12-hour closed-door House grilling drew bipartisan rebuke over his inability to recall key details.",
-    "Macro/Policy: Congress passed a sweeping energy-permitting bill and sent it to Trump's desk, reshaping how data-center and grid costs get allocated amid AI-driven power demand.",
-    "Macro/Policy: CMS issued a roadmap for Medicare to pay for AI-driven clinical care, and a new DEA rule taking effect Jan. 1 sets registration requirements for virtual prescribing of controlled substances."
+    "Markets: Wall St mixed at Wed close (Nasdaq +0.3%, S&P +0.1%, Dow -0.2%); bitcoin crashed ~12% to ~$52.4K on an NSA/tech-giant encryption alert, dragging Strategy (-15%) and Coinbase (-10%).",
+    "Markets: Cybersecurity and chip stocks surged on the same scare — CrowdStrike and Palo Alto Networks each up ~14%, AMD +7.2%, Micron +5.8%; gold jumped to ~$3,763/oz (+2.3%) while crude slid ~3% to ~$84/bbl despite continued Strait of Hormuz tanker attacks.",
+    "Companies: Nvidia's Jensen Huang testified before the Senate Banking Committee on export controls, admitting chips reached China via smuggling; a House Republican alleges the China ties run deeper than the Alice Huang affair. NVDA shares slipped just 0.8%.",
+    "Companies: BHP and Lundin Mining approved an $8.7B investment in Argentina's Vicuña copper project; Exxon and Chevron are prioritizing debt paydown over output growth with elevated oil profits, per the FT.",
+    "Macro/Policy: Trump signed the bipartisan permitting overhaul into law, seen disproportionately boosting natural gas (exports, pipelines) over renewables; November jobs report due from the Labor Department Friday."
   ]
 }
