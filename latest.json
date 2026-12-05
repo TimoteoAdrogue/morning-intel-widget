@@ -1,12 +1,13 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T06:34:25Z",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T06:34:44Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: Wall St mixed at Wed close (Nasdaq +0.3%, S&P +0.1%, Dow -0.2%); bitcoin crashed ~12% to ~$52.4K on an NSA/tech-giant encryption alert, dragging Strategy (-15%) and Coinbase (-10%).",
-    "Markets: Cybersecurity and chip stocks surged on the same scare — CrowdStrike and Palo Alto Networks each up ~14%, AMD +7.2%, Micron +5.8%; gold jumped to ~$3,763/oz (+2.3%) while crude slid ~3% to ~$84/bbl despite continued Strait of Hormuz tanker attacks.",
-    "Companies: Nvidia's Jensen Huang testified before the Senate Banking Committee on export controls, admitting chips reached China via smuggling; a House Republican alleges the China ties run deeper than the Alice Huang affair. NVDA shares slipped just 0.8%.",
-    "Companies: BHP and Lundin Mining approved an $8.7B investment in Argentina's Vicuña copper project; Exxon and Chevron are prioritizing debt paydown over output growth with elevated oil profits, per the FT.",
-    "Macro/Policy: Trump signed the bipartisan permitting overhaul into law, seen disproportionately boosting natural gas (exports, pipelines) over renewables; November jobs report due from the Labor Department Friday."
+    "Markets: Stocks sold off Thursday — S&P 500 -1.5%, Nasdaq -2.4%, Dow -396 pts (-0.8%) — as OpenAI's revenue miss sparked a broad AI-sector selloff; gold rose to ~$3,809/oz, crude slipped to ~$83/bbl.",
+    "Markets: Bitcoin fell below $50,000 for the first time in over two years on fears AI could crack crypto encryption.",
+    "Companies: OpenAI missed its Q4 revenue target (~$50B annualized revenue, flat for two months) after shrinking its latest funding round and valuation.",
+    "Companies: Nvidia dropped 7.8% (worst Dow performer) as congressional scrutiny of CEO Jensen Huang's China chip dealings intensified and its 10-Q filing slipped; SoftBank -9.7%, Oracle -9.4%, CoreWeave/Nebius each off more than 11%.",
+    "Macro/Policy: November payrolls fell by 6,000 (vs. +86,000 expected) even as unemployment dropped to 4%, a near two-year low; Fed rate decision due Wednesday, Dec. 9.",
+    "Macro/Policy: Trump signed the bipartisan permitting/transmission overhaul (BAAJA) into law, requiring data centers to help fund grid upgrades — expected to boost gas pipeline buildout."
   ]
 }
