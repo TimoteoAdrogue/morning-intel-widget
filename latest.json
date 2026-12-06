@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T06:34:44Z",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T12:00:00Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: Stocks sold off Thursday — S&P 500 -1.5%, Nasdaq -2.4%, Dow -396 pts (-0.8%) — as OpenAI's revenue miss sparked a broad AI-sector selloff; gold rose to ~$3,809/oz, crude slipped to ~$83/bbl.",
-    "Markets: Bitcoin fell below $50,000 for the first time in over two years on fears AI could crack crypto encryption.",
-    "Companies: OpenAI missed its Q4 revenue target (~$50B annualized revenue, flat for two months) after shrinking its latest funding round and valuation.",
-    "Companies: Nvidia dropped 7.8% (worst Dow performer) as congressional scrutiny of CEO Jensen Huang's China chip dealings intensified and its 10-Q filing slipped; SoftBank -9.7%, Oracle -9.4%, CoreWeave/Nebius each off more than 11%.",
-    "Macro/Policy: November payrolls fell by 6,000 (vs. +86,000 expected) even as unemployment dropped to 4%, a near two-year low; Fed rate decision due Wednesday, Dec. 9.",
-    "Macro/Policy: Trump signed the bipartisan permitting/transmission overhaul (BAAJA) into law, requiring data centers to help fund grid upgrades — expected to boost gas pipeline buildout."
+    "Markets: Stocks sold off Friday as the AI-sector slump deepened — S&P 500 -1.47% to 7,297.07 (worst day since Nov. 20), Nasdaq -2.37% to 24,186.78, Dow -0.77% to 50,760.79; on the week the S&P was roughly flat and the Nasdaq edged up.",
+    "Markets: Chipmakers led the rout — Nvidia -7.8%, Micron -6.9%, the SMH semiconductor ETF -6.7% — with SK Hynix and Samsung each down ~6% in Seoul trading.",
+    "Markets: Bitcoin extended its slide to roughly $51,000, on track for one of its worst months in years; Brent crude fell 1.6% to ~$91.45/bbl.",
+    "Companies: Anthropic shares fell 6.9% Friday after briefly touching a post-IPO high earlier in the session.",
+    "Macro/Policy: University of Michigan consumer sentiment's current-conditions gauge rose to 50.8 (from 49.4 in Nov., still below the 53.1 estimate), with 1-year inflation expectations at 3.5%.",
+    "Macro/Policy: The 10-year Treasury yield closed above 5% for a third straight session (5.08%) as markets brace for the Fed's final 2026 rate decision on Wednesday, Dec. 9."
   ]
 }
