@@ -1,13 +1,15 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T12:00:00Z",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T06:35:19Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: Stocks sold off Friday as the AI-sector slump deepened — S&P 500 -1.47% to 7,297.07 (worst day since Nov. 20), Nasdaq -2.37% to 24,186.78, Dow -0.77% to 50,760.79; on the week the S&P was roughly flat and the Nasdaq edged up.",
-    "Markets: Chipmakers led the rout — Nvidia -7.8%, Micron -6.9%, the SMH semiconductor ETF -6.7% — with SK Hynix and Samsung each down ~6% in Seoul trading.",
-    "Markets: Bitcoin extended its slide to roughly $51,000, on track for one of its worst months in years; Brent crude fell 1.6% to ~$91.45/bbl.",
-    "Companies: Anthropic shares fell 6.9% Friday after briefly touching a post-IPO high earlier in the session.",
-    "Macro/Policy: University of Michigan consumer sentiment's current-conditions gauge rose to 50.8 (from 49.4 in Nov., still below the 53.1 estimate), with 1-year inflation expectations at 3.5%.",
-    "Macro/Policy: The 10-year Treasury yield closed above 5% for a third straight session (5.08%) as markets brace for the Fed's final 2026 rate decision on Wednesday, Dec. 9."
+    "Markets: The Fed's two-day FOMC meeting starts Tuesday, with its final 2026 rate decision due Wednesday (Dec. 9) and November CPI following Thursday; markets are largely pricing another quarter-point hike, to a 4.00%-4.25% range.",
+    "Markets: Friday's close capped a rough week for AI-linked names — S&P 500 -1.47%, Nasdaq -2.37% — with chipmakers hit hardest (Nvidia -7.8%, Micron -6.9%) and bitcoin extending its slide to roughly $51,000.",
+    "Markets: November payrolls fell by 6,000 (vs. +86K expected) and unemployment rose to 4.0%, reviving labor-market softness concerns heading into the Fed decision.",
+    "Companies: OpenAI's spending surged in H2 2026, putting it on track to burn roughly $45B in cash this year; separately, Nvidia may delay its 10-Q filing, adding to AI-sector jitters.",
+    "Companies: Character.ai is selling its app and business via bankruptcy sales, and C3.ai withdrew its fiscal 2027 guidance as it shifts business models.",
+    "Companies: Apple is partnering with news publishers to feed Siri AI answers; Amazon rolled out a new open-weight AI model plus a custom AI chip.",
+    "Macro/Policy: EU regulators accused Meta of insufficient scam enforcement on Facebook/Instagram, risking a large fine; French President Macron argued AI liability should fall on companies rather than executives.",
+    "Macro/Policy: The NSA warned AI advances could threaten current encryption standards, prompting a US tech coalition to push for faster adoption of post-quantum encryption."
   ]
 }
