@@ -1,15 +1,13 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T06:35:19Z",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T06:34:54Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: The Fed's two-day FOMC meeting starts Tuesday, with its final 2026 rate decision due Wednesday (Dec. 9) and November CPI following Thursday; markets are largely pricing another quarter-point hike, to a 4.00%-4.25% range.",
-    "Markets: Friday's close capped a rough week for AI-linked names — S&P 500 -1.47%, Nasdaq -2.37% — with chipmakers hit hardest (Nvidia -7.8%, Micron -6.9%) and bitcoin extending its slide to roughly $51,000.",
-    "Markets: November payrolls fell by 6,000 (vs. +86K expected) and unemployment rose to 4.0%, reviving labor-market softness concerns heading into the Fed decision.",
-    "Companies: OpenAI's spending surged in H2 2026, putting it on track to burn roughly $45B in cash this year; separately, Nvidia may delay its 10-Q filing, adding to AI-sector jitters.",
-    "Companies: Character.ai is selling its app and business via bankruptcy sales, and C3.ai withdrew its fiscal 2027 guidance as it shifts business models.",
-    "Companies: Apple is partnering with news publishers to feed Siri AI answers; Amazon rolled out a new open-weight AI model plus a custom AI chip.",
-    "Macro/Policy: EU regulators accused Meta of insufficient scam enforcement on Facebook/Instagram, risking a large fine; French President Macron argued AI liability should fall on companies rather than executives.",
-    "Macro/Policy: The NSA warned AI advances could threaten current encryption standards, prompting a US tech coalition to push for faster adoption of post-quantum encryption."
+    "Markets: Stocks fell again ahead of the Fed's two-day rate meeting (decision due Wed. Dec. 9) — S&P 500 -1%, Nasdaq -1.5%, with chipmakers hit hardest (PHLX Semiconductor index -4%).",
+    "Markets: Gold climbed toward records (~$3,803, +0.5%) while crude oil fell (~$81.28, -2.25%) and the 10-year Treasury yield slipped, as investors de-risked into the Fed decision.",
+    "Companies: Tesla and SpaceX called off merger talks after failing to agree on valuation and terms — Tesla shares fell ~10%, SpaceX fell ~2.9%, raising questions about how SpaceX funds its massive AI data-center spending without Tesla's backing.",
+    "Companies: Nvidia shares fell roughly 6-8% after again delaying its quarterly SEC filing, citing material weaknesses in internal controls tied to a board probe into CEO Jensen Huang's undisclosed conflict-of-interest relationships; auditor PwC's prior opinion is no longer considered reliable.",
+    "Macro/Policy: The Fed began its two-day FOMC meeting Tuesday, with a rate decision expected Wednesday amid a stubbornly elevated inflation backdrop.",
+    "Macro/Policy: New York Gov. Kathy Hochul proposed raising corporate and pass-through taxes on high earners to fund over $3 billion annually in universal child care."
   ]
 }
