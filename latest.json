@@ -1,13 +1,14 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T06:34:54Z",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T06:35:06Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: Stocks fell again ahead of the Fed's two-day rate meeting (decision due Wed. Dec. 9) — S&P 500 -1%, Nasdaq -1.5%, with chipmakers hit hardest (PHLX Semiconductor index -4%).",
-    "Markets: Gold climbed toward records (~$3,803, +0.5%) while crude oil fell (~$81.28, -2.25%) and the 10-year Treasury yield slipped, as investors de-risked into the Fed decision.",
-    "Companies: Tesla and SpaceX called off merger talks after failing to agree on valuation and terms — Tesla shares fell ~10%, SpaceX fell ~2.9%, raising questions about how SpaceX funds its massive AI data-center spending without Tesla's backing.",
-    "Companies: Nvidia shares fell roughly 6-8% after again delaying its quarterly SEC filing, citing material weaknesses in internal controls tied to a board probe into CEO Jensen Huang's undisclosed conflict-of-interest relationships; auditor PwC's prior opinion is no longer considered reliable.",
-    "Macro/Policy: The Fed began its two-day FOMC meeting Tuesday, with a rate decision expected Wednesday amid a stubbornly elevated inflation backdrop.",
-    "Macro/Policy: New York Gov. Kathy Hochul proposed raising corporate and pass-through taxes on high earners to fund over $3 billion annually in universal child care."
+    "Markets: Stocks snapped a two-day skid Tuesday (Nasdaq +0.8%, S&P 500 +0.5%, Dow +318) but stayed subdued heading into today's Fed decision, with 2-year yields rising to 4.82% as traders debate whether the Fed is too hawkish given a weak jobs report.",
+    "Markets: Oil rose ~1% (Brent ~$90.75) after Treasury Secretary Bessent said the U.S. blockade is close to shutting off Iranian oil exports entirely.",
+    "Companies: Nvidia faces today's extended deadline to file its delayed 10-Q over internal-control weaknesses tied to the Jensen Huang conflict-of-interest probe; shares slipped another 0.8% Tuesday awaiting word.",
+    "Companies: SpaceX shares jumped 5.4% Tuesday, its best session in weeks, even as the scrapped Tesla merger leaves it facing costlier financing for ~$300B of planned 2027 AI spending — more than Microsoft or Meta.",
+    "Companies: OpenAI's financial squeeze is widening — ~$45B of expected 2026 cash burn against $750B in data-center commitments through 2030, a lackluster GPT-6.2 launch, and an October raise that fell short of its $30B target — a sharp contrast with Anthropic, now trading ~37% above its IPO price.",
+    "Companies: AutoZone dropped 6.7% (Advance Auto Parts -7%) on margin concerns despite beating on same-store sales.",
+    "Macro/Policy: The AI-sector 'credibility' selloff persists — Nvidia, Micron, CoreWeave and other AI-linked names slid Monday on doubts about sales forecasts amid China-chip export curbs and falling AI token prices; major telecoms report AI-powered hacking attempts have multiplied in recent months."
   ]
 }
