@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T06:35:06Z",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T06:34:24Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: Stocks snapped a two-day skid Tuesday (Nasdaq +0.8%, S&P 500 +0.5%, Dow +318) but stayed subdued heading into today's Fed decision, with 2-year yields rising to 4.82% as traders debate whether the Fed is too hawkish given a weak jobs report.",
-    "Markets: Oil rose ~1% (Brent ~$90.75) after Treasury Secretary Bessent said the U.S. blockade is close to shutting off Iranian oil exports entirely.",
-    "Companies: Nvidia faces today's extended deadline to file its delayed 10-Q over internal-control weaknesses tied to the Jensen Huang conflict-of-interest probe; shares slipped another 0.8% Tuesday awaiting word.",
-    "Companies: SpaceX shares jumped 5.4% Tuesday, its best session in weeks, even as the scrapped Tesla merger leaves it facing costlier financing for ~$300B of planned 2027 AI spending — more than Microsoft or Meta.",
-    "Companies: OpenAI's financial squeeze is widening — ~$45B of expected 2026 cash burn against $750B in data-center commitments through 2030, a lackluster GPT-6.2 launch, and an October raise that fell short of its $30B target — a sharp contrast with Anthropic, now trading ~37% above its IPO price.",
-    "Companies: AutoZone dropped 6.7% (Advance Auto Parts -7%) on margin concerns despite beating on same-store sales.",
-    "Macro/Policy: The AI-sector 'credibility' selloff persists — Nvidia, Micron, CoreWeave and other AI-linked names slid Monday on doubts about sales forecasts amid China-chip export curbs and falling AI token prices; major telecoms report AI-powered hacking attempts have multiplied in recent months."
+    "Markets: Fed (Chair Warsh) hiked rates 25bp to 4.00-4.25%, defying Trump's push for cuts, and signaled 2-3 more hikes ahead; S&P 500 and Dow ended roughly flat, Nasdaq +0.2%, 10-yr yield eased to ~4.94%",
+    "Markets: Bitcoin rebounded above $50K on the biggest ETF inflow day since Oct 21; Coinbase +8.8%, Strategy +8.9%; gold hit fresh highs (+1.75% to ~$3,864)",
+    "Companies: Nvidia shares swung (-8% then +2.3%) around a delayed 10-Q; PwC withdrew reliance on its internal-controls opinion tied to the Jensen Huang conduct probe",
+    "Companies: DOJ charged a Chinese executive over illegally funneling Nvidia chips to China via Singapore's Megaspeed; Rio Tinto to invest $2.9B extending its Kennecott copper mine",
+    "Macro/Policy: November existing home sales fell to a 16-year low, underscoring a weakening housing market; Trump accused the Fed of trying to \"strangle the economy\" after the hike",
+    "Macro/Policy: EIA cut its 2027 gas price forecast to $3.52/gallon on expected higher oil output; Gulf oil exports still adapting to Strait of Hormuz attacks (~88% of 2025 average)"
   ]
 }
