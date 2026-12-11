@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T06:34:24Z",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T06:34:32Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: Fed (Chair Warsh) hiked rates 25bp to 4.00-4.25%, defying Trump's push for cuts, and signaled 2-3 more hikes ahead; S&P 500 and Dow ended roughly flat, Nasdaq +0.2%, 10-yr yield eased to ~4.94%",
-    "Markets: Bitcoin rebounded above $50K on the biggest ETF inflow day since Oct 21; Coinbase +8.8%, Strategy +8.9%; gold hit fresh highs (+1.75% to ~$3,864)",
-    "Companies: Nvidia shares swung (-8% then +2.3%) around a delayed 10-Q; PwC withdrew reliance on its internal-controls opinion tied to the Jensen Huang conduct probe",
-    "Companies: DOJ charged a Chinese executive over illegally funneling Nvidia chips to China via Singapore's Megaspeed; Rio Tinto to invest $2.9B extending its Kennecott copper mine",
-    "Macro/Policy: November existing home sales fell to a 16-year low, underscoring a weakening housing market; Trump accused the Fed of trying to \"strangle the economy\" after the hike",
-    "Macro/Policy: EIA cut its 2027 gas price forecast to $3.52/gallon on expected higher oil output; Gulf oil exports still adapting to Strait of Hormuz attacks (~88% of 2025 average)"
+    "Markets: Stocks sold off hard Wed after an AI data-center financing scare - Dow -3.1% (-1,587 pts), S&P 500 -2.9%, Nasdaq -3%; all 11 S&P sectors fell",
+    "Markets: Nvidia -5.5%, Caterpillar -7.8% (Dow's worst), neoclouds Nebius -10% and CoreWeave -6.4%; gold -2.35%, 10-yr yield eased to ~4.93%",
+    "Companies: Nvidia-backed Nscale paused a West Virginia data center built to serve Anthropic, citing a financing holdup - a possible sign Nvidia is pulling back on backing data-center debt",
+    "Companies: Nvidia filed its delayed 10-Q with no restatement of results, easing a key overhang; shares rose after-hours. JetBlue flagged financial strain: $8B+ debt, no profit since 2019",
+    "Macro/Policy: November CPI eased to 3.7% y/y (core 2.9%), but traders now see 80% odds of a January Fed rate move, up from 67% before the data",
+    "Macro/Policy: AI-assisted cyberattacks have surged roughly 100x since July per CrowdStrike, hitting DoorDash, the College Board and the EU Commission; ~half of US states risk a Medicaid budget shortfall in FY2027 per KFF"
   ]
 }
