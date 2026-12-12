@@ -1,13 +1,14 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T06:34:32Z",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T06:34:24Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: Stocks sold off hard Wed after an AI data-center financing scare - Dow -3.1% (-1,587 pts), S&P 500 -2.9%, Nasdaq -3%; all 11 S&P sectors fell",
-    "Markets: Nvidia -5.5%, Caterpillar -7.8% (Dow's worst), neoclouds Nebius -10% and CoreWeave -6.4%; gold -2.35%, 10-yr yield eased to ~4.93%",
-    "Companies: Nvidia-backed Nscale paused a West Virginia data center built to serve Anthropic, citing a financing holdup - a possible sign Nvidia is pulling back on backing data-center debt",
-    "Companies: Nvidia filed its delayed 10-Q with no restatement of results, easing a key overhang; shares rose after-hours. JetBlue flagged financial strain: $8B+ debt, no profit since 2019",
-    "Macro/Policy: November CPI eased to 3.7% y/y (core 2.9%), but traders now see 80% odds of a January Fed rate move, up from 67% before the data",
-    "Macro/Policy: AI-assisted cyberattacks have surged roughly 100x since July per CrowdStrike, hitting DoorDash, the College Board and the EU Commission; ~half of US states risk a Medicaid budget shortfall in FY2027 per KFF"
+    "Markets: Stocks stabilized Fri after Thu's near-3% S&P plunge - S&P +0.3%, Nasdaq +1.1%, but Dow -0.3% (-154 pts); 10-yr Treasury yield fell further to ~4.88% on Fed rate-hike worries",
+    "Markets: Oil tumbled ~5% - Brent near $85.50, WTI below $80 for the first time since August - as Mideast risk premium eased and IEA sees a fragile 2027 supply surplus",
+    "Companies: Airlines had their best day of the year on falling crude (United +~11%, Delta/Southwest close behind); Dell fell ~9% on Nvidia-exposure jitters; Principal Financial dropped 8.6% on a multi-day 401(k) tech outage",
+    "Companies: Nvidia's governance scandal around CEO Jensen Huang continues to weigh on AI-chip sentiment following his congressional testimony on chip-diversion controls",
+    "Macro/Policy: JPMorgan's Jamie Dimon and Microsoft's Brad Smith warned Congress that AI-enabled cyberattacks could disrupt banks and critical infrastructure",
+    "Macro/Policy: Washington is weighing 'soft nationalization' of frontier AI research and a new tax on data centers' energy use, as bipartisan support builds for the SAFE AI Act",
+    "Macro/Policy: Next week brings heightened political scrutiny of the Fed, key econ data (retail sales, housing starts, consumer sentiment), and earnings from Oracle, Micron and Nike"
   ]
 }
