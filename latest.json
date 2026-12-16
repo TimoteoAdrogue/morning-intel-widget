@@ -1,14 +1,15 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T06:33:00Z",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T06:34:28Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: Stocks slipped to start the week - Dow -1%, S&P 500 and Nasdaq both -1.2% - as tech and bank shares led declines on AI-demand doubts and the Fed's hawkish tilt",
-    "Markets: Oil ticked up to ~$77.57/bbl after Friday's four-month low; Strait of Hormuz attacks complicate last week's Iran de-escalation optimism; gold fell ~1.6% to $3,685",
-    "Markets: Treasury yields eased slightly, with the 2s/10s spread near its narrowest in roughly two years, as investors weigh sticky inflation against possible 2027 Fed rate hikes",
-    "Companies: Anthropic's first post-IPO lockup opens today - up to 303M shares, ~27% of IPO float - a key test for its rebound; the stock joins the Nasdaq-100 on Dec 21",
-    "Companies: Earnings this week from BHP (today), Oracle, Micron and Nike will test the AI-capex and consumer-spending narratives",
-    "Macro/Policy: World leaders gather in Miami for the G20 summit, with possible news on trade and AI regulation; Commerce Secretary Lutnick testifies before the Senate on chip export controls",
-    "Macro/Policy: Today's data: November producer-price index (PPI) and the Empire State manufacturing survey"
+    "Markets: Dow fell 1.6% Monday, erasing its 2026 gains; S&P 500 -1.3%, Nasdaq -0.9%, as hot wholesale inflation data stoked rate-hike fears",
+    "Markets: Oracle jumped ~10% after cloud revenue surged 80%, but broader tech stayed weak; Nvidia fell 3.6% on reports it paused some AI-chip shipments to China",
+    "Markets: AI-bubble jitters widen - S&P 500 down ~8% since late September while the equal-weight index is up 2%, one of the widest gaps since 2007; junk-rated AI-borrower bonds now yield a record premium over similar debt",
+    "Markets: Bitcoin slipped; crypto-treasury stocks Strategy and BitMine fell after Strategy disclosed spending far more buying back its own preferred shares than buying bitcoin",
+    "Macro/Policy: NY Fed's John Williams turned more hawkish, now expects additional rate hikes in 2027, calling AI 'a persistent driver' of inflation - follows the Fed's Dec. 9 quarter-point hike to 4.00%-4.25%",
+    "Macro/Policy: November PPI cooled slightly month-over-month but remains elevated, reinforcing bets on further 2027 Fed hikes",
+    "Companies: Oracle's AI buildout is piling on debt even as cloud revenue surges, leaving it more exposed if AI demand cools - WSJ calls it an 'AI knife-edge'",
+    "Companies: OpenAI launched GPT-6.3 Astra to fix a weak reception to its prior model, with revenue trailing targets ahead of a planned 2027 IPO"
   ]
 }
