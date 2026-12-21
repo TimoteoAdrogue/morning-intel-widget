@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T06:34:25Z",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T06:35:32Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: Wall Street closed out the week strong Friday - S&P 500 +1.5%, Dow +1.2%, Nasdaq +1.9% - extending Thursday's chip-led rebound; no new session since (markets closed over the weekend)",
-    "Markets: Memory chips sold off after Micron guided to only ~7% revenue growth next quarter (vs ~17% in each of the last two) - shares fell 6.2%, rival Sandisk dropped 4.4%",
-    "Markets: Cruise operators rallied 6-7% (Carnival, Norwegian, Royal Caribbean) after Carnival reported record bookings at record prices for both 2027 and 2028",
-    "Companies: Nvidia's unusually flat gross margins (75.0%, 74.9%, 75.0%, 74.8% the last four quarters) are drawing fresh scrutiny from investors amid the scandal around CEO Jensen Huang",
-    "Companies: Commerce Secretary Howard Lutnick clashed with senators in a contentious hearing over claims he delayed curbing suspected Nvidia chip smuggling to China; bipartisan criticism of his export-control record continues",
-    "Companies: Anthropic published an index of AI-identified biological research targets (\"Conjectures\") - 270 candidates - backed by $100M in funding for follow-up research",
-    "Macro/Policy: US consumer sentiment improved for a second straight month - the Michigan index rose to 56.4 in December from 51.5 in November, topping the preliminary 55.7 read",
-    "Macro/Policy: WSJ reports major US banks suspect China-linked state actors are behind a recent wave of AI-fueled cyberattacks"
+    "Markets: Global stocks extended Friday's rally into Monday - Asia higher (Nikkei +1.45%, Kospi +1%, ASX 200 +1%) and US futures modestly firmer pre-open, with no major new catalyst over the weekend",
+    "Markets: US enters a holiday-shortened week; Wednesday brings the PCE price index plus personal income/spending data - the Fed's preferred inflation gauge",
+    "Markets: 10-year Treasury yield sits near 4.98%; gold extended its slide after Friday's -1.75% drop; crude little changed around $81/bbl WTI",
+    "Companies: Earnings on deck this week include BHP Group, Paychex and KB Home",
+    "Companies: Amazon and Microsoft are reportedly set to join Nvidia and OpenAI in signing a White House \"superintelligence\" accord",
+    "Companies: Nvidia's unusually flat gross margins and governance questions around CEO Jensen Huang remain a live overhang highlighted by WSJ's Heard on the Street",
+    "Macro/Policy: Fed raised rates a quarter point to 4.00%-4.25% at its Dec 8-9 meeting under Chair Kevin Warsh, signaling further hikes in 2027 as inflation (CPI +3.7% y/y) stays above target",
+    "Macro/Policy: One bright spot - US consumer sentiment hit a two-month high (Michigan index 56.4 in December) even as the Fed stays hawkish"
   ]
 }
