@@ -1,14 +1,15 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T06:45:00Z",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T06:33:00Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: Nvidia stays volatile as fallout from the Jensen Huang governance saga (resignation, then reinstatement) continues to weigh on sentiment; analysts remain split, with some warning the stock's floor depends on Huang's position",
-    "Markets: Cracks are showing in AI financing - yields on AI-linked debt (e.g. CoreWeave) have risen and OpenAI's latest private round came in below hopes, fueling debate over whether the capital window for the AI buildout is closing into 2027",
-    "Companies: Congress has now passed sweeping new export-control legislation banning sales of the most powerful AI chips to China and requiring licenses for many others - the biggest tightening of chip export rules in years - sending it to Trump's desk",
-    "Companies: Commerce Dept added 51 firms to its export blacklist following Secretary Lutnick's Senate grilling over Nvidia chips reaching China; OpenAI is eyeing an IPO in H1 2027 after its reduced funding round",
-    "Companies: Shell is scaling back its solar business (per Axios Energy)",
-    "Macro/Policy: November CPI cooled (-0.1% m/m, +3.7% y/y), but November payrolls showed a net job cut with Sept/Oct revised lower - a mixed read for the Fed under new chair Kevin Warsh",
-    "Macro/Policy: Democrats take over the House and several governorships in January; incoming governors in Texas, New Mexico and Michigan have floated moratoria on new AI data-center projects, a risk to the buildout's pace"
+    "Markets: S&P 500 +0.8%, Nasdaq +1.1%, Dow +325 pts (+0.7%) on Dec 23 - the fifth gain in six sessions as the year-end rally continues; U.S. markets close early (1pm ET) Thu and are shut Fri for Christmas",
+    "Markets: Chip stocks swung as Trump cast doubt on signing the China chip-export-restriction bill Congress passed; the PHLX Semiconductor index still closed up 1.8%",
+    "Markets: 10-year Treasury yield held near 5.02% even as the Fed's preferred inflation gauge (PCE) rose to 3.8% y/y in November - well above the 2% target",
+    "Markets: Oil fell 3.6% to ~$81/bbl; gold climbed to ~$3,636/oz; bitcoin slipped to ~$46,800",
+    "Companies: Anthropic shares whipsawed around their Nasdaq-100 inclusion - up 12.8% Friday on index-fund buying, then down more than 10% intraday Monday, settling near $138",
+    "Companies: SpaceX gained 3%+ after confirming it deliberately throttled Starlink speeds for Ukraine's drone forces this fall",
+    "Macro/Policy: PJM, the largest U.S. power grid operator, missed its 2029-30 capacity target by 16 GW - an 'urgent' shortfall analysts say could prompt FERC intervention",
+    "Macro/Policy: European defense stocks are regaining momentum as Russia's hybrid attacks on Europe escalate and U.S. military support pulls back"
   ]
 }
