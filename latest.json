@@ -1,15 +1,14 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T06:33:00Z",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T06:33:00Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: S&P 500 +0.8%, Nasdaq +1.1%, Dow +325 pts (+0.7%) on Dec 23 - the fifth gain in six sessions as the year-end rally continues; U.S. markets close early (1pm ET) Thu and are shut Fri for Christmas",
-    "Markets: Chip stocks swung as Trump cast doubt on signing the China chip-export-restriction bill Congress passed; the PHLX Semiconductor index still closed up 1.8%",
-    "Markets: 10-year Treasury yield held near 5.02% even as the Fed's preferred inflation gauge (PCE) rose to 3.8% y/y in November - well above the 2% target",
-    "Markets: Oil fell 3.6% to ~$81/bbl; gold climbed to ~$3,636/oz; bitcoin slipped to ~$46,800",
-    "Companies: Anthropic shares whipsawed around their Nasdaq-100 inclusion - up 12.8% Friday on index-fund buying, then down more than 10% intraday Monday, settling near $138",
-    "Companies: SpaceX gained 3%+ after confirming it deliberately throttled Starlink speeds for Ukraine's drone forces this fall",
-    "Macro/Policy: PJM, the largest U.S. power grid operator, missed its 2029-30 capacity target by 16 GW - an 'urgent' shortfall analysts say could prompt FERC intervention",
-    "Macro/Policy: European defense stocks are regaining momentum as Russia's hybrid attacks on Europe escalate and U.S. military support pulls back"
+    "Markets: S&P 500 +0.7%, Dow +432 pts (+0.9%), Nasdaq +0.6% in Thursday's holiday-shortened session - fresh records, S&P now up ~8.5% YTD. U.S. markets are shut today for Christmas.",
+    "Markets: 10-year Treasury yield held near 5.03%, its highest sustained level since 2007; futures are pricing a quarter-point Fed rate hike in January.",
+    "Markets: Gold hit ~$3,647/oz (+0.8%) and bitcoin jumped to ~$48,950 (+3.8%); crude eased to ~$80.52/bbl despite Mideast tensions.",
+    "Companies: Anthropic shares rose 2.7% as a new report flagged how humans are struggling to oversee the hundreds of thousands of AI agents now at work there; OpenAI's Altman renewed calls for an AI-capability regulator.",
+    "Companies: Despite blockbuster Anthropic and SpaceX IPOs this year, the number of U.S.-listed public companies kept shrinking to ~3,580, vs. a late-1990s peak above 7,300.",
+    "Macro/Policy: The U.S.-China trade truce was extended six months to July 2027, giving Washington more time to cut critical-industry dependence on China.",
+    "Macro/Policy: Strait of Hormuz tensions keep escalating - IRGC claims of record tanker mine strikes this month have pushed transit volumes ~80% below pre-war levels and oil flows down ~42%."
   ]
 }
