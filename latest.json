@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T06:33:00Z",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T06:33:00Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: Stocks fell for a 4th straight session into year-end (Dec 30) \u2014 S&P 500 -0.8% to 7,333.97, Dow -0.9% to ~50,000.68, Nasdaq -0.8% to 24,739.44 \u2014 with the Dow and Nasdaq now erasing their earlier 2026 gains in thin holiday trade.",
-    "Markets: The 10-year Treasury yield climbed to a ~4-week high near 5.1%, putting bonds on pace for their first losing year since 2022; Brent crude eased toward the high-$80s and the yen firmed to ~162/dollar.",
-    "Companies: Alphabet (GOOGL) fell roughly 1-2% (~$42B in market value) after disclosing hackers used compromised credentials to breach a standalone Gemini testing environment on Dec 24-25 and copy source code from two Gemini model versions; Google says it found no evidence of tampering, insider involvement, or customer/training-data access, and is working with the FBI.",
-    "Companies: Cybersecurity names had a blowout December \u2014 Palo Alto Networks, Fortinet, CrowdStrike and South Korea's Genians all rallied hard on a post-quantum-encryption push and bullish analyst calls (Wells Fargo, Cantor), though Palo Alto's ~740x trailing P/E is drawing valuation concerns.",
-    "Companies: Chipmakers (Nvidia, Micron, Sandisk) stayed under pressure from a China AI-chip export bill and lingering doubts about returns on AI infrastructure spending; travel/cruise stocks (Carnival, Royal Caribbean, Norwegian) fell after US military strikes on Cuba.",
-    "Macro/Policy: The Fed's December FOMC minutes, released Dec 30, showed officials divided over further hikes in 2027; markets are pricing roughly an 85% chance of a January rate increase.",
-    "Macro/Policy: Geopolitical risk stays elevated \u2014 US strikes on Cuban military sites (Dec 28) have had a muted market reaction so far absent retaliation, while a developing US-Venezuela crude deal and China's threatened rare-earth export curbs (in response to the chip bill) remain in focus heading into the new year."
+    "Markets: US exchanges closed for New Year's Day. Last session (Dec 30) capped a 4th straight down day, with the S&P 500 ending 2026 near 7,334, erasing the Dow and Nasdaq's earlier-year gains in thin holiday trade.",
+    "Markets: The 10-year Treasury yield is holding near a ~4-week high around 5.1%, putting bonds on track for their first losing year since 2022; the dollar finished 2026 up over 8%, its best annual gain since 2015.",
+    "Companies: Alphabet/Google's Gemini breach probe continues \u2014 hackers used stolen employee credentials to copy source code from two Gemini 4 models (Hydrogen and Carbon) in a Dec 24-25 intrusion; Google still reports no evidence of customer data or model-weight theft, FBI investigation ongoing.",
+    "Companies: Chipmakers (Nvidia, Micron, Sandisk) remain pressured by China AI-chip export curbs, while cybersecurity names (Palo Alto Networks, CrowdStrike, Fortinet) kept rallying into year-end on post-quantum-encryption demand.",
+    "Macro/Policy: Oil's brief spike from the Dec 28 US strike on Cuba has faded \u2014 Cuba produces negligible crude, limiting the supply impact, and officials say no further strikes are planned absent retaliation.",
+    "Macro/Policy: December's FOMC minutes showed Fed officials split on the pace of 2027 hikes; markets are pricing roughly 85% odds of a rate increase at the January meeting."
   ]
 }
