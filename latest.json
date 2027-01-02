@@ -1,13 +1,14 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T06:33:00Z",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T06:33:00Z",
   "title": "Morning Intel",
   "bullets": [
-    "Markets: US exchanges closed for New Year's Day. Last session (Dec 30) capped a 4th straight down day, with the S&P 500 ending 2026 near 7,334, erasing the Dow and Nasdaq's earlier-year gains in thin holiday trade.",
-    "Markets: The 10-year Treasury yield is holding near a ~4-week high around 5.1%, putting bonds on track for their first losing year since 2022; the dollar finished 2026 up over 8%, its best annual gain since 2015.",
-    "Companies: Alphabet/Google's Gemini breach probe continues \u2014 hackers used stolen employee credentials to copy source code from two Gemini 4 models (Hydrogen and Carbon) in a Dec 24-25 intrusion; Google still reports no evidence of customer data or model-weight theft, FBI investigation ongoing.",
-    "Companies: Chipmakers (Nvidia, Micron, Sandisk) remain pressured by China AI-chip export curbs, while cybersecurity names (Palo Alto Networks, CrowdStrike, Fortinet) kept rallying into year-end on post-quantum-encryption demand.",
-    "Macro/Policy: Oil's brief spike from the Dec 28 US strike on Cuba has faded \u2014 Cuba produces negligible crude, limiting the supply impact, and officials say no further strikes are planned absent retaliation.",
-    "Macro/Policy: December's FOMC minutes showed Fed officials split on the pace of 2027 hikes; markets are pricing roughly 85% odds of a rate increase at the January meeting."
+    "Markets: US exchanges closed today (New Year's Day holiday Jan 1, Saturday Jan 2 \u2014 no trading). Last session (Dec 31) capped a 4th straight down day: S&P 500 -0.90% to 7,265.61, Dow -0.88% to 49,520.78, Nasdaq -0.96% to 24,493.17.",
+    "Markets: 2026 full-year scorecard \u2014 S&P 500 +6.14% (weakest annual gain since 2022), Dow +~3%, Nasdaq +5.38%; stocks fell in each of the last four months of the year.",
+    "Macro/Policy: December's FOMC minutes showed Fed officials split on the pace of 2027 hikes; markets are pricing roughly 85% odds of a rate increase at the January meeting, with core PCE inflation near 3.4%, well above the 2% target.",
+    "Macro/Policy: New Jan 1 tariffs and a chip-export-control law tightening sales to China took effect; oil's brief spike from the Dec 28 US strike on Cuba's Havana port has faded since Cuba is a minor crude producer.",
+    "Macro/Policy: Next catalysts \u2014 the Jan 8 jobs report, the Fed's first 2027 policy meeting, and Q4 earnings season starting mid-month (P&G reports Jan 22).",
+    "Companies: Google disclosed hackers used stolen employee credentials to copy source code from two Gemini 4 models in a Dec 24-25 breach of a test environment; no evidence of customer data or model-weight theft, FBI investigating.",
+    "Companies: Chipmakers (Nvidia, Micron, SanDisk) remain pressured by China AI-chip export curbs, while cybersecurity names (Palo Alto Networks, CrowdStrike, Fortinet) kept rallying into year-end on post-quantum-encryption demand; Chegg set a 1-for-10 reverse split effective Jan 8."
   ]
 }
